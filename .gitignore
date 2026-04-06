@@ -1,0 +1,46 @@
+# Build artifacts
+build/
+out/
+
+# Backup (personal data)
+backup/
+
+# Platform tools & USB drivers (downloadable)
+platform-tools/
+pt_old/
+pt_old.zip
+usb_driver/
+usb_driver.zip
+
+# Installers & external tools
+HiSuite_setup.exe
+zadig.exe
+usbipd.msi
+
+# Windows batch scripts (debug/local use)
+check_fb.bat
+check_fb2.bat
+fb_admin.bat
+fb_old.bat
+fix_fastboot.bat
+
+# Local helper scripts
+fastboot_py.py
+
+# Phone properties dump
+phone_props.txt
+
+# Compiled object files
+*.o
+
+# Claude Code local settings
+.claude/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
